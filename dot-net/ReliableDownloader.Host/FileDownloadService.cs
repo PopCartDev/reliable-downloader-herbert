@@ -7,7 +7,7 @@ namespace Accurx.ReliableDownloader.Host;
 
 internal record FileDownloadServiceSettings
 {
-    public static string SectionName => "FileDownloadService";
+    public static string SectionName => "FileDownloadService"; 
 
     public required Uri SourceUrl { get; init; }
     public required string DestinationFilePath { get; init; }
